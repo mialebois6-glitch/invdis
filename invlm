@@ -30,4 +30,4 @@ client.on('messageCreate', async (message) => {
   }
 });
 
-client.login("TON_TOKEN");
+client.login("TOKEN");
